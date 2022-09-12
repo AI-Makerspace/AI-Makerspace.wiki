@@ -10,13 +10,13 @@ Datasets are imperative to train AI models and access to quality data is always 
 * [Data.world](https://data.world/)
 * [UCI ML Dataset](https://archive.ics.uci.edu/ml/datasets.php)
 * [Datahub.io](https://datahub.io/search)
-* <span style="text-decoration:underline;">GitHub[/awesome-public-dataset](https://github.com/awesomedata/awesome-public-datasets)</span>
+* <span style="text-decoration:underline;">[GitHub/awesome-public-dataset](https://github.com/awesomedata/awesome-public-datasets)</span>
 * [Govdata.de](https://www.govdata.de/)
 * [Destatis.de](https://www.destatis.de/EN/Service/OpenData/_node.html)
 * [Data.gov](https://data.gov/)
 * [CMU library Dataset](https://guides.library.cmu.edu/machine-learning/datasets) 
-* <span style="text-decoration:underline;">University[ of Hamburg Dataset TUHH](https://www.fdr.uni-hamburg.de/)</span>
-* <span style="text-decoration:underline;">P[aperswithCode/Dataset](https://paperswithcode.com/datasets)</span>
+* <span style="text-decoration:underline;">[University of Hamburg Dataset TUHH](https://www.fdr.uni-hamburg.de/)</span>
+* <span style="text-decoration:underline;">[PaperswithCode/Dataset](https://paperswithcode.com/datasets)</span>
 * Computer Vision datasets:
     * [Visualdata.io ](https://visualdata.io/discovery)
     * [xView](http://xviewdataset.org/#dataset)
