@@ -1,1 +1,1 @@
-Welcome to the AI-Makerspace wiki!
+Welcome to the AI-Makerspace Wiki!
